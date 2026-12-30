@@ -44,7 +44,7 @@
   border: none !important;
 }
 /* Media Query */
-@media (max-width: 768.98px) {
+@media (max-width: 767.98px) {
   .admin-sidebar {
     display: none;
   }

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Button, Nav, Offcanvas } from "react-bootstrap";
+import { Button, Offcanvas } from "react-bootstrap";
 import { NavLink } from "react-router-dom";
 import { MdOutlineLogout } from "react-icons/md";
 import { MdDashboard } from "react-icons/md";
@@ -23,7 +23,12 @@ export const AdminSidebar = () => {
   return (
     <>
       {/*Mobile  Toggle Button */}
-      <Button variant="light" className="toggle-btn" onClick={handleShow}>
+      <Button
+        variant="light"
+        className="toggle-btn"
+        onClick={handleShow}
+        aria-label="Open admin menu"
+      >
         <FaBars />
       </Button>
 
@@ -32,7 +37,7 @@ export const AdminSidebar = () => {
         <h3>ShopSphere</h3>
 
         <div className="sidebar-links">
-          <NavLink className="nav-link" to="/admin">
+          <NavLink className="nav-link" to="/admin" end>
             <MdDashboard /> Dashboard
           </NavLink>
 
@@ -60,15 +65,23 @@ export const AdminSidebar = () => {
 
         <Offcanvas.Body>
           <div className="sidebar-links">
-            <NavLink className="nav-link" to="/admin">
+            <NavLink className="nav-link" to="/admin" end onClick={handleClose}>
               <MdDashboard /> Dashboard
             </NavLink>
 
-            <NavLink className="nav-link" to="/admin/products">
+            <NavLink
+              className="nav-link"
+              to="/admin/products"
+              onClick={handleClose}
+            >
               <MdInventory /> Products
             </NavLink>
 
-            <NavLink className="nav-link" to="/admin/order">
+            <NavLink
+              className="nav-link"
+              to="/admin/order"
+              onClick={handleClose}
+            >
               <MdShoppingBag /> Orders
             </NavLink>
           </div>
