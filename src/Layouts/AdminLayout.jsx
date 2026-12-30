@@ -9,10 +9,10 @@ export const AdminLayout = () => {
       <AdminNavbar />
       <Container fluid>
         <Row>
-          <Col md={2}>
+          <Col xs={12} md="auto">
             <AdminSidebar />
           </Col>
-          <Col md={10}>
+          <Col xs={12} md style={{ minWidth: 0 }}>
             <main className="admin-main">
               <Outlet />
             </main>
