@@ -1,27 +1,56 @@
-
-
 .admin-sidebar {
+  width: 200px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding:20px;
-  border-right:1px solid #eee;
-  position:sticky;
-  top:0;
-  background-color:#e8e7ed;
+  padding: 20px;
+  border-right: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background-color: #f3f0ff;
   border-radius: 15px;
 }
-.sidebar_links{
-  gap:10px;
-  margin-top:auto;
+
+.toggle-btn {
+  display: none !important;
 }
-.sidebar-links .nav-link.active{
-    background-color: #845ef7;
-    color: white !important;
-    border-radius: 8px;
+
+.sidebar-links {
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
 }
-.logout_button{
-  width:100%;
+
+.sidebar-links .nav-link {
+  padding: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-links .nav-link:hover {
+  background-color: rgba(132, 94, 247, 0.1);
+}
+.sidebar-links .nav-link.active {
+  background-color: #845ef7;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.logout-section {
+  margin-top: auto;
+}
+.logout-button {
   background-color: #845ef7 !important;
-border: none!important;
+  border: none !important;
+}
+/* Media Query */
+@media (max-width: 767.98px) {
+  .admin-sidebar {
+    display: none;
+  }
+
+  .toggle-btn {
+    display: block !important;
+    margin-top: 15px;
+  }
 }
